@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE RESIDENCE // CINEMATIC WALKTHROUGH</title>
+<meta name="theme-color" content="#060607">
+<meta name="description" content="The Residence — a hilltop Mediterranean villa. A cinematic scroll walkthrough concept.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,400;1,9..144,500&family=Archivo:wght@600;700;800;900&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-mark">VS</div>
+    <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+    <div class="preloader-pct" id="preloaderPct">00%</div>
+    <div class="preloader-label">LOADING WALKTHROUGH</div>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="siteNav">
+  <a href="#top" class="nav-mark">
+    THE RESIDENCE
+    <span class="nav-mark-sub">MEDITERRANEAN HILLSIDE</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#residence">01. Overview</a>
+    <a href="#rooms">02. Mechanism</a>
+    <a href="#material">03. Materials</a>
+    <a href="#numbers">04. Assembly</a>
+    <a href="#inquire">05. Journal</a>
+  </nav>
+  <button class="nav-menu-btn" type="button" aria-label="Menu">MENU <span></span></button>
+</header>
+
+<!-- ============ 01 — CINEMATIC SCRUB HERO ============ -->
+<section id="top" class="scrub-section" style="height:520vh;">
+  <div class="scrub-pin">
+    <canvas id="scrubCanvas"></canvas>
+    <div class="scrub-vignette"></div>
+    <div class="scrub-grain"></div>
+
+    <!-- Top info bar -->
+    <div class="scrub-topbar">
+      <span class="rec-indicator"><i></i>REC <span id="hudTimecode">00:00:00:00</span></span>
+      <span class="topbar-title">THE RESIDENCE &nbsp;·&nbsp; CINEMATIC WALKTHROUGH</span>
+      <span class="topbar-specs">4K &nbsp;·&nbsp; 24FPS &nbsp;·&nbsp; F2.8</span>
+    </div>
+
+    <!-- Viewfinder frame -->
+    <div class="viewfinder" aria-hidden="true">
+      <span class="vf-corner vf-tl"></span>
+      <span class="vf-corner vf-tr"></span>
+      <span class="vf-corner vf-bl"></span>
+      <span class="vf-corner vf-br"></span>
+      <span class="vf-reticle"></span>
+    </div>
+
+    <!-- Opening title (chapter 01 only) -->
+    <div class="scrub-title" id="scrubTitle">
+      <span class="eyebrow">A CINEMATIC WALKTHROUGH</span>
+      <h1>The <em>Residence</em></h1>
+      <span class="scrub-title-sub">Mediterranean Hillside</span>
+    </div>
+
+    <!-- Per-chapter content block -->
+    <div class="scrub-chapter" id="scrubChapter">
+      <span class="chapter-eyebrow"><span id="chapterIndex">01</span> · <span id="chapterLocation">APPROACH</span></span>
+      <h2 class="chapter-title"><span id="chapterLine1">Above</span><br><em id="chapterLine2">Everything</em></h2>
+      <span class="chapter-material"><span id="chapterMaterial">HILLTOP POSITION · 680 M² FOOTPRINT</span></span>
+      <p class="chapter-copy" id="chapterCopy">The residence emerges from the ridge line as the camera descends.</p>
+    </div>
+
+    <!-- Left vertical rail -->
+    <div class="rail rail-left">
+      <span class="rail-label">SCROLL TO EXPLORE</span>
+      <div class="rail-dots" id="railDots">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+
+    <!-- Right vertical rail -->
+    <div class="rail rail-right">
+      <span class="rail-label">PRINCIPAL LEVEL</span>
+      <div class="rail-ticks"></div>
+    </div>
+
+    <!-- Bottom info bar -->
+    <div class="scrub-bottombar">
+      <span class="bottombar-chapter"><i id="chapterDot"></i><span id="chapterLabelFull">01 · APPROACH</span><span class="waveform"><b></b><b></b><b></b><b></b><b></b></span></span>
+      <span class="bottombar-readout">
+        <span id="hudIso">400</span>
+        <span id="hudKelvin">5200K</span>
+        <span>CHAPTER <span id="hudChapterFrac">01/05</span></span>
+        <span>FRAME <span id="hudFrame">001/100</span></span>
+        <span class="scrub-active-badge">▲ SCRUB ACTIVE</span>
+      </span>
+    </div>
+
+    <!-- Scrub timeline -->
+    <div class="scrub-timeline">
+      <div class="timeline-ticks" id="timelineTicks"></div>
+      <div class="timeline-fill" id="timelineFill"></div>
+      <div class="timeline-handle" id="timelineHandle"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 — THE RESIDENCE (intro) ============ -->
+<section id="residence" class="section residence-intro">
+  <div class="container">
+    <span class="eyebrow">02 // THE RESIDENCE</span>
+    <h2 class="headline-xl">THE<br>VILLA.</h2>
+    <p class="residence-copy">
+      Six bedrooms across a single connected level. Every room opens to a terrace.
+      Designed around the landscape — not the other way around.
+    </p>
+
+    <div class="stat-row stat-row--6">
+      <div class="stat"><span class="stat-label">Total Area</span><span class="stat-num">680 M²</span></div>
+      <div class="stat"><span class="stat-label">Bedrooms</span><span class="stat-num">6</span></div>
+      <div class="stat"><span class="stat-label">Pool Length</span><span class="stat-num">18 M</span></div>
+      <div class="stat"><span class="stat-label">Valley View</span><span class="stat-num">180°</span></div>
+      <div class="stat"><span class="stat-label">Terraces</span><span class="stat-num">3</span></div>
+      <div class="stat"><span class="stat-label">Floor Level</span><span class="stat-num">1</span></div>
+    </div>
+
+    <a href="#rooms" class="cta-link">Explore the Villa <span>→</span></a>
+  </div>
+</section>
+
+<!-- ============ 03 — THE NUMBERS ============ -->
+<section id="numbers" class="section numbers">
+  <div class="container">
+    <span class="eyebrow">03 / THE NUMBERS</span>
+  </div>
+  <div class="numbers-grid">
+    <div class="number-card">
+      <span class="number-index">01</span>
+      <span class="number-big">680</span>
+      <span class="number-label">Square Metres</span>
+      <p>Six bedrooms, three terraces, a study, and an open kitchen — all within a single connected floor plan.</p>
+    </div>
+    <div class="number-card">
+      <span class="number-index">02</span>
+      <span class="number-big">18M</span>
+      <span class="number-label">Infinity Pool</span>
+      <p>White travertine limestone deck with glass-edge overflow. The valley disappears below the waterline.</p>
+    </div>
+    <div class="number-card">
+      <span class="number-index">03</span>
+      <span class="number-big">180°</span>
+      <span class="number-label">Panoramic Valley View</span>
+      <p>Uninterrupted horizon from every principal room. Rolling hills, open sky, and total privacy.</p>
+    </div>
+    <div class="number-card">
+      <span class="number-index">04</span>
+      <span class="number-big">6</span>
+      <span class="number-label">Private Bedrooms</span>
+      <p>Each suite with ensuite bath, bespoke joinery, and direct terrace access. No shared walls.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 — THE ROOMS (horizontal pin-pan) ============ -->
+<section id="rooms" class="section rooms-intro">
+  <div class="container">
+    <span class="eyebrow">04 / THE ROOMS</span>
+    <h2 class="headline-xl">EVERY<br>ROOM.</h2>
+    <span class="pan-hint">SCROLL ↓ TO PAN →</span>
+  </div>
+</section>
+
+<section class="pan-section" style="height:500vh;">
+  <div class="pan-pin">
+    <div class="pan-track" id="panTrack">
+
+      <article class="pan-panel">
+        <img src="frames/villa/f_002.jpg" alt="Aerial exterior view of the villa on the hilltop">
+        <div class="pan-overlay">
+          <span class="pan-counter">01 / 05</span>
+          <span class="eyebrow">01 — THE EXTERIOR</span>
+          <h3 class="headline-lg">ABOVE<br>EVERYTHING.</h3>
+          <p>Hilltop position — 680 m² of pure intention</p>
+        </div>
+      </article>
+
+      <article class="pan-panel">
+        <img src="frames/villa/f_150.jpg" alt="Living room lounge open to the valley view">
+        <div class="pan-overlay">
+          <span class="pan-counter">02 / 05</span>
+          <span class="eyebrow">02 — THE LOUNGE</span>
+          <h3 class="headline-lg">OPEN TO<br>THE VALLEY.</h3>
+          <p>Full-height glass — the view is the room</p>
+        </div>
+      </article>
+
+      <article class="pan-panel">
+        <img src="frames/villa/f_090.jpg" alt="Kitchen with Calacatta marble island and copper pendant lights">
+        <div class="pan-overlay">
+          <span class="pan-counter">03 / 05</span>
+          <span class="eyebrow">03 — THE KITCHEN</span>
+          <h3 class="headline-lg">CALACATTA<br>MARBLE.</h3>
+          <p>Copper pendants · dark cabinetry · polished concrete</p>
+        </div>
+      </article>
+
+      <article class="pan-panel">
+        <img src="frames/villa/f_240.jpg" alt="Infinity pool with glass edge overlooking the valley">
+        <div class="pan-overlay">
+          <span class="pan-counter">04 / 05</span>
+          <span class="eyebrow">04 — THE POOL</span>
+          <h3 class="headline-lg">GLASS<br>EDGE.</h3>
+          <p>18 × 4 m — travertine limestone deck</p>
+        </div>
+      </article>
+
+      <article class="pan-panel">
+        <img src="frames/villa/f_190.jpg" alt="Outdoor terrace with seating and panoramic valley view">
+        <div class="pan-overlay">
+          <span class="pan-counter">05 / 05</span>
+          <span class="eyebrow">05 — THE TERRACE</span>
+          <h3 class="headline-lg">DINE<br>OUTDOOR.</h3>
+          <p>Three terraces · 180° valley panorama</p>
+        </div>
+      </article>
+
+    </div>
+    <div class="pan-progress"><div class="pan-progress-fill" id="panProgressFill"></div></div>
+  </div>
+</section>
+
+<!-- ============ 05 — THE RESIDENCE (materials intro) ============ -->
+<section class="section residence-intro residence-intro--alt">
+  <div class="container">
+    <span class="eyebrow">02 // THE RESIDENCE</span>
+    <h2 class="headline-xl">NOT JUST<br>A HOUSE.</h2>
+    <p class="residence-copy">
+      Every surface is a considered decision. Calacatta marble, floating oak,
+      travertine limestone — crafted to live as beautifully as it looks.
+      One hilltop position. 180° of valley.
+    </p>
+
+    <div class="stat-row stat-row--6">
+      <div class="stat"><span class="stat-label">Living Area</span><span class="stat-num">680 m²</span></div>
+      <div class="stat"><span class="stat-label">Bedrooms</span><span class="stat-num">6</span></div>
+      <div class="stat"><span class="stat-label">Terraces</span><span class="stat-num">3</span></div>
+      <div class="stat"><span class="stat-label">Pool</span><span class="stat-num">18×4 M</span></div>
+      <div class="stat"><span class="stat-label">Views</span><span class="stat-num">180°</span></div>
+      <div class="stat"><span class="stat-label">Position</span><span class="stat-num">Hilltop</span></div>
+    </div>
+
+    <a href="#inquire" class="cta-link">Request Private Viewing <span>→</span></a>
+  </div>
+</section>
+
+<!-- ============ 06 — THE MATERIAL ============ -->
+<section id="material" class="section material">
+  <div class="container">
+    <span class="eyebrow">06 / THE MATERIAL</span>
+    <h2 class="headline-xl">PURE.</h2>
+    <div class="material-sub">
+      <span class="material-name">Calacatta Marble</span>
+      <span class="material-caption">Italian quarried — kitchen island &amp; all bathrooms</span>
+    </div>
+
+    <div class="material-swatches">
+      <div class="swatch swatch--calacatta">
+        <span class="swatch-name">Calacatta</span>
+        <span class="swatch-desc">Marble</span>
+      </div>
+      <div class="swatch swatch--oak">
+        <span class="swatch-name">European</span>
+        <span class="swatch-desc">Oak</span>
+      </div>
+      <div class="swatch swatch--travertine">
+        <span class="swatch-name">Travertine</span>
+        <span class="swatch-desc">Limestone</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INQUIRE / FOOTER CTA ============ -->
+<section id="inquire" class="section inquire">
+  <div class="container inquire-inner">
+    <span class="eyebrow">SCHEDULE YOUR PRIVATE VIEWING</span>
+    <h2 class="headline-xl">OWN<br>THE VILLA.</h2>
+    <form class="inquire-form" onsubmit="return false;">
+      <div class="form-row">
+        <label>Name<input type="text" name="name" placeholder="Your full name"></label>
+        <label>Email<input type="email" name="email" placeholder="you@example.com"></label>
+      </div>
+      <label>Message<textarea name="message" rows="3" placeholder="Preferred viewing dates, questions about the property…"></textarea></label>
+      <button type="submit">Send Inquiry →</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <span class="nav-mark">THE RESIDENCE<span class="nav-mark-sub">MEDITERRANEAN HILLSIDE</span></span>
+    <span class="footer-tag">THE RESIDENCE — MEDITERRANEAN HILLSIDE</span>
+    <nav class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#inquire">Contact</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <span class="viewings-badge"><i></i>Viewings Available</span>
+    <span class="footer-credit">Built by <strong>Livora</strong> · cinematic websites for any brand</span>
+    <span class="footer-copy">© 2026 The Residence — Concept listing, design &amp; development demo</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
